@@ -2,3 +2,4 @@
 # Add user roles feature on 2018-02-11 00:45:18
 # Improve API performance on 2018-01-10 08:59:33
 # Add authentication module on 2018-07-04 09:52:50
+# Fix database connection bug on 2018-11-11 07:01:39
