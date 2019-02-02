@@ -12,3 +12,4 @@
 # Implement caching mechanism on 2019-02-12 17:00:26
 # Update project documentation on 2019-09-08 02:41:52
 # Improve API performance on 2019-06-27 23:57:04
+# Refactor user service on 2019-02-02 16:32:47
