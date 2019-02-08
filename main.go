@@ -8,3 +8,4 @@
 # Fix database connection bug on 2019-03-12 03:16:25
 # Update project documentation on 2019-03-19 17:48:20
 # Add authentication module on 2019-04-02 10:23:44
+# Implement caching mechanism on 2019-02-08 09:54:16
