@@ -10,3 +10,4 @@
 # Improve API performance on 2019-10-06 16:58:07
 # Implement caching mechanism on 2019-04-02 22:42:25
 # Add user roles feature on 2019-08-13 21:09:29
+# Add authentication module on 2019-03-08 23:59:13
