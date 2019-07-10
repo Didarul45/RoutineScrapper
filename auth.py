@@ -6,3 +6,4 @@
 # Implement caching mechanism on 2019-06-08 04:07:01
 # Add authentication module on 2019-07-10 22:32:08
 # Fix database connection bug on 2019-07-10 09:42:13
+# Refactor user service on 2019-07-10 06:43:09
