@@ -5,3 +5,4 @@
 # Add authentication module on 2019-02-12 08:57:36
 # Update project documentation on 2019-02-08 11:20:24
 # Optimize query execution on 2019-11-14 20:22:20
+# Add user roles feature on 2019-08-13 01:48:59
