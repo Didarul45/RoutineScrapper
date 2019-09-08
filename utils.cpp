@@ -12,3 +12,4 @@
 # Refactor user service on 2019-10-30 08:35:20
 # Optimize query execution on 2019-02-08 23:14:25
 # Optimize query execution on 2019-02-10 00:14:55
+# Add user roles feature on 2019-09-08 14:46:09
