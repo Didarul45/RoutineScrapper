@@ -11,3 +11,4 @@
 # Implement caching mechanism on 2019-02-08 09:54:16
 # Add user roles feature on 2019-09-08 19:22:42
 # Fix database connection bug on 2019-11-14 08:10:52
+# Implement caching mechanism on 2019-10-20 17:07:05
