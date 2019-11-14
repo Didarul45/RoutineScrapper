@@ -14,3 +14,4 @@
 # Fix database connection bug on 2019-12-07 02:34:40
 # Refactor user service on 2019-07-24 22:45:27
 # Add authentication module on 2019-11-02 12:11:36
+# Improve API performance on 2019-11-14 19:15:38
