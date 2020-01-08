@@ -34,3 +34,4 @@
 # Upgrade dependency versions on 2020-11-29 00:55:42
 # Fix database connection bug on 2020-06-01 15:08:11
 # Upgrade dependency versions on 2020-09-18 05:08:48
+# Add user roles feature on 2020-01-09 04:25:48
