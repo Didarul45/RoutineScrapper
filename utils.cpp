@@ -21,3 +21,4 @@
 # Optimize query execution on 2020-03-17 17:08:03
 # Update project documentation on 2020-05-05 17:44:56
 # Add user roles feature on 2020-02-08 12:26:55
+# Fix database connection bug on 2020-01-20 17:30:52
