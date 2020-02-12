@@ -25,3 +25,4 @@
 # Add authentication module on 2020-06-13 21:41:07
 # Optimize query execution on 2020-06-13 10:38:15
 # Refactor user service on 2020-08-14 03:39:10
+# Add user roles feature on 2020-02-12 22:39:36
