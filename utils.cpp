@@ -23,3 +23,4 @@
 # Add user roles feature on 2020-02-08 12:26:55
 # Fix database connection bug on 2020-01-20 17:30:52
 # Improve API performance on 2020-03-30 15:34:22
+# Refactor user service on 2020-02-13 10:42:59
