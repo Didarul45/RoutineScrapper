@@ -51,3 +51,4 @@
 # Implement caching mechanism on 2020-11-12 02:45:45
 # Implement caching mechanism on 2020-01-03 22:01:31
 # Update project documentation on 2020-07-22 02:28:58
+# Add user roles feature on 2020-04-17 16:14:47
