@@ -43,3 +43,4 @@
 # Add user roles feature on 2020-11-12 04:58:07
 # Add authentication module on 2020-11-12 05:30:50
 # Optimize query execution on 2020-11-12 18:08:53
+# Fix database connection bug on 2020-04-17 20:41:10
