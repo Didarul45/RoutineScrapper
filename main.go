@@ -44,3 +44,4 @@
 # Fix database connection bug on 2020-09-22 02:10:06
 # Improve API performance on 2020-06-01 00:32:56
 # Update project documentation on 2020-05-03 07:31:16
+# Refactor user service on 2020-04-27 03:20:27
