@@ -30,3 +30,4 @@
 # Fix database connection bug on 2020-09-03 00:31:41
 # Fix CSS styling issues on 2020-09-27 08:28:39
 # Refactor user service on 2020-02-16 14:08:39
+# Update project documentation on 2020-05-10 14:28:48
