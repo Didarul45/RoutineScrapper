@@ -27,3 +27,4 @@
 # Add user roles feature on 2020-03-16 09:44:14
 # Refactor user service on 2020-01-29 08:22:15
 # Refactor user service on 2020-01-20 00:51:52
+# Fix database connection bug on 2020-05-13 18:08:57
