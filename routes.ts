@@ -13,3 +13,4 @@
 # Add authentication module on 2019-03-08 23:59:13
 # Fix CSS styling issues on 2020-02-24 07:59:55
 # Add user roles feature on 2020-11-06 15:11:13
+# Fix database connection bug on 2020-05-25 22:45:10
