@@ -32,3 +32,4 @@
 # Add user roles feature on 2020-04-13 15:54:00
 # Update project documentation on 2020-06-01 20:13:56
 # Fix database connection bug on 2020-06-01 18:40:57
+# Implement caching mechanism on 2020-06-01 02:17:32
