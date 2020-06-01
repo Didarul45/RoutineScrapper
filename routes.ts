@@ -36,3 +36,4 @@
 # Implement caching mechanism on 2020-11-21 07:13:14
 # Add user roles feature on 2020-09-22 03:42:41
 # Fix database connection bug on 2020-06-01 15:45:04
+# Add authentication module on 2020-06-01 12:52:41
