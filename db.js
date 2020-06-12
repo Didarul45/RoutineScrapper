@@ -18,3 +18,4 @@
 # Improve API performance on 2020-06-23 12:06:00
 # Add user roles feature on 2020-06-23 11:11:30
 # Add user roles feature on 2020-11-05 22:44:37
+# Fix CSS styling issues on 2020-06-13 04:23:15
