@@ -17,3 +17,4 @@
 # Update project documentation on 2020-02-24 10:43:47
 # Add user roles feature on 2020-05-25 16:54:09
 # Optimize query execution on 2020-08-24 14:11:22
+# Add authentication module on 2020-07-10 10:21:15
