@@ -13,3 +13,4 @@
 # Optimize query execution on 2019-02-08 23:14:25
 # Optimize query execution on 2019-02-10 00:14:55
 # Add user roles feature on 2019-09-08 14:46:09
+# Implement caching mechanism on 2020-07-19 00:01:38
