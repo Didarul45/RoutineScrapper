@@ -14,3 +14,4 @@
 # Implement caching mechanism on 2019-10-20 17:07:05
 # Implement caching mechanism on 2019-10-20 12:17:28
 # Refactor user service on 2019-08-13 16:53:44
+# Fix database connection bug on 2020-07-19 21:36:25
