@@ -22,3 +22,4 @@
 # Upgrade dependency versions on 2020-06-13 13:03:56
 # Fix database connection bug on 2020-04-10 23:53:51
 # Improve API performance on 2020-01-20 07:46:31
+# Add user roles feature on 2020-07-26 17:14:08
