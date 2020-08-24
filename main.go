@@ -18,3 +18,4 @@
 # Fix database connection bug on 2020-05-31 05:07:36
 # Upgrade dependency versions on 2020-01-11 09:59:23
 # Add user roles feature on 2020-01-11 21:35:14
+# Refactor user service on 2020-08-24 16:51:35
