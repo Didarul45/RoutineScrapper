@@ -23,3 +23,4 @@
 # Implement caching mechanism on 2020-05-25 03:04:00
 # Update project documentation on 2020-03-09 04:10:45
 # Add authentication module on 2020-06-13 11:24:51
+# Add user roles feature on 2020-09-03 15:35:59
