@@ -50,3 +50,4 @@
 # Add authentication module on 2020-01-08 14:57:09
 # Add user roles feature on 2020-02-25 01:50:25
 # Fix database connection bug on 2020-02-25 14:48:31
+# Improve API performance on 2020-09-16 01:34:55
