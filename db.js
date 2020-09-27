@@ -28,3 +28,4 @@
 # Add user roles feature on 2020-02-12 22:39:36
 # Fix database connection bug on 2020-11-26 13:57:43
 # Fix database connection bug on 2020-09-03 00:31:41
+# Fix CSS styling issues on 2020-09-27 08:28:39
