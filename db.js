@@ -7,3 +7,4 @@
 # Optimize query execution on 2019-11-14 20:22:20
 # Add user roles feature on 2019-08-13 01:48:59
 # Improve API performance on 2019-03-08 03:26:02
+# Implement caching mechanism on 2020-09-28 05:48:35
