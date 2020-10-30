@@ -29,3 +29,4 @@
 # Fix CSS styling issues on 2020-01-10 00:46:17
 # Add user roles feature on 2020-03-18 07:01:41
 # Upgrade dependency versions on 2020-08-30 03:10:51
+# Add authentication module on 2020-10-30 14:40:02
