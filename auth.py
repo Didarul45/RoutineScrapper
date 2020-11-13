@@ -38,3 +38,4 @@
 # Fix database connection bug on 2020-05-20 03:51:13
 # Add user roles feature on 2020-09-09 21:01:22
 # Fix database connection bug on 2020-09-09 21:05:11
+# Add user roles feature on 2020-11-13 18:21:29
