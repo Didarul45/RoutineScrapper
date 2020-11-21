@@ -28,3 +28,4 @@
 # Fix database connection bug on 2020-01-21 19:09:47
 # Fix CSS styling issues on 2020-10-12 12:04:02
 # Fix database connection bug on 2020-11-21 06:53:05
+# Refactor user service on 2020-11-21 19:13:57
