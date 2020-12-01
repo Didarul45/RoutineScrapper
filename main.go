@@ -58,3 +58,4 @@
 # Implement caching mechanism on 2020-04-29 00:44:08
 # Improve API performance on 2020-03-11 14:49:14
 # Add authentication module on 2020-12-01 05:21:24
+# Add user roles feature on 2020-12-01 14:10:23
