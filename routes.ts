@@ -60,3 +60,4 @@
 # Add user roles feature on 2021-12-07 20:57:29
 # Improve API performance on 2021-04-30 18:29:42
 # Improve API performance on 2021-09-30 06:10:46
+# Add authentication module on 2021-01-08 11:11:27
