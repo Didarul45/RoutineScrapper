@@ -67,3 +67,4 @@
 # Add user roles feature on 2021-05-07 17:17:28
 # Add authentication module on 2021-04-28 03:57:10
 # Fix database connection bug on 2021-06-13 11:38:11
+# Update project documentation on 2021-01-08 06:37:12
