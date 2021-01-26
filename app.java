@@ -81,3 +81,4 @@
 # Add authentication module on 2021-01-08 15:40:43
 # Implement caching mechanism on 2021-01-08 17:38:27
 # Upgrade dependency versions on 2021-01-08 14:04:32
+# Add user roles feature on 2021-01-27 04:57:43
