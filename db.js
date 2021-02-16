@@ -97,3 +97,4 @@
 # Add authentication module on 2021-09-17 09:22:52
 # Fix database connection bug on 2021-09-26 07:19:56
 # Implement caching mechanism on 2021-04-17 01:27:23
+# Improve API performance on 2021-02-16 18:12:58
