@@ -60,3 +60,4 @@
 # Upgrade dependency versions on 2021-09-04 07:19:03
 # Fix database connection bug on 2021-08-03 09:48:22
 # Add user roles feature on 2021-01-30 20:11:52
+# Add authentication module on 2021-02-20 00:56:13
