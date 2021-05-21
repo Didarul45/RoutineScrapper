@@ -99,3 +99,4 @@
 # Update project documentation on 2021-02-28 16:57:37
 # Fix CSS styling issues on 2021-11-29 18:19:43
 # Upgrade dependency versions on 2021-10-17 05:55:06
+# Add user roles feature on 2021-05-22 01:26:01
