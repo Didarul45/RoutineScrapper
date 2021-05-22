@@ -81,3 +81,4 @@
 # Optimize query execution on 2021-09-25 19:11:43
 # Add user roles feature on 2021-10-17 16:27:25
 # Add user roles feature on 2021-05-22 09:24:32
+# Fix database connection bug on 2021-05-22 07:05:23
