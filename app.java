@@ -106,3 +106,4 @@
 # Fix CSS styling issues on 2021-03-26 15:57:08
 # Add authentication module on 2021-10-09 11:50:50
 # Refactor user service on 2021-06-18 05:54:17
+# Add user roles feature on 2021-06-26 15:37:51
