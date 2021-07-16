@@ -103,3 +103,4 @@
 # Upgrade dependency versions on 2021-05-22 13:42:09
 # Fix CSS styling issues on 2021-03-26 03:37:20
 # Implement caching mechanism on 2021-07-16 23:18:16
+# Add user roles feature on 2021-07-16 19:09:58
