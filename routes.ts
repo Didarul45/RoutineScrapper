@@ -96,3 +96,4 @@
 # Implement caching mechanism on 2021-02-09 12:55:57
 # Refactor user service on 2021-02-09 22:19:10
 # Upgrade dependency versions on 2021-10-12 00:33:56
+# Add user roles feature on 2021-08-16 09:15:37
