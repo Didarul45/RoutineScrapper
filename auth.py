@@ -88,3 +88,4 @@
 # Refactor user service on 2021-08-02 12:28:17
 # Update project documentation on 2021-08-02 15:31:34
 # Implement caching mechanism on 2021-08-02 05:02:06
+# Add user roles feature on 2021-11-13 06:12:46
