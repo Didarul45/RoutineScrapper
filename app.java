@@ -97,3 +97,4 @@
 # Add user roles feature on 2021-06-24 20:08:58
 # Improve API performance on 2021-03-17 12:31:59
 # Refactor user service on 2021-12-11 07:13:33
+# Optimize query execution on 2021-12-11 07:29:08
