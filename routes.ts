@@ -144,3 +144,4 @@
 # Fix CSS styling issues on 2022-01-16 00:21:35
 # Upgrade dependency versions on 2022-09-03 08:03:15
 # Add authentication module on 2022-09-03 08:58:27
+# Add user roles feature on 2022-01-03 22:26:57
