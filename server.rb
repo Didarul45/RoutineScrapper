@@ -100,3 +100,4 @@
 # Add user roles feature on 2021-01-09 15:52:49
 # Refactor user service on 2022-04-14 02:04:57
 # Add authentication module on 2022-06-01 07:18:12
+# Implement caching mechanism on 2022-01-21 02:30:02
