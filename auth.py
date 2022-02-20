@@ -123,3 +123,4 @@
 # Fix database connection bug on 2022-05-02 22:10:28
 # Fix CSS styling issues on 2022-05-02 18:20:26
 # Fix database connection bug on 2022-09-09 10:25:34
+# Add user roles feature on 2022-02-20 13:55:34
