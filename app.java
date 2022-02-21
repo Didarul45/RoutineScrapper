@@ -158,3 +158,4 @@
 # Improve API performance on 2022-08-26 19:19:46
 # Refactor user service on 2022-01-02 07:58:05
 # Upgrade dependency versions on 2022-09-15 00:02:01
+# Add user roles feature on 2022-02-21 23:04:56
