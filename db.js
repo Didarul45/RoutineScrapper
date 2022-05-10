@@ -147,3 +147,4 @@
 # Improve API performance on 2022-01-27 12:14:05
 # Fix database connection bug on 2022-07-05 12:00:30
 # Add user roles feature on 2022-08-01 22:45:22
+# Implement caching mechanism on 2022-05-10 15:20:42
