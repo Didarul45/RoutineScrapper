@@ -164,3 +164,4 @@
 # Update project documentation on 2022-09-03 12:23:45
 # Refactor user service on 2022-01-03 16:40:53
 # Fix database connection bug on 2022-05-13 01:57:11
+# Add user roles feature on 2022-05-28 11:38:45
