@@ -135,3 +135,4 @@
 # Implement caching mechanism on 2022-01-03 16:18:08
 # Implement caching mechanism on 2022-01-03 01:50:41
 # Add authentication module on 2022-05-13 12:49:25
+# Add user roles feature on 2022-06-05 18:03:07
