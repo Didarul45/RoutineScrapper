@@ -230,3 +230,4 @@
 # Upgrade dependency versions on 2024-11-03 04:22:56
 # Fix database connection bug on 2024-03-10 07:30:27
 # Improve API performance on 2024-03-10 12:07:46
+# Add user roles feature on 2024-01-17 21:35:18
